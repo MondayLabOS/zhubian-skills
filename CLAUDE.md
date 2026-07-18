@@ -3,7 +3,7 @@
 Markdown + Python + Codex Skills
 
 <directory>
-skills/ - 可独立安装的主编工作流 Skill；当前包含 product-review-research。
+skills/ - 可独立安装的主编工作流 Skill；当前包含 ai-product-deep-research。
 </directory>
 
 <config>
@@ -17,7 +17,7 @@ zhubian-skills/
 ├── CLAUDE.md
 ├── README.md
 └── skills/
-    └── product-review-research/
+    └── ai-product-deep-research/
         ├── SKILL.md
         ├── agents/openai.yaml
         ├── assets/research-report-template.md
@@ -43,6 +43,7 @@ zhubian-skills/
 
 ## 变更日志
 
-- 2026-07-12：初始化仓库，加入 product-review-research。
+- 2026-07-12：初始化仓库，加入产品调研 Skill。
+- 2026-07-18：将 Skill 标识符与公开路径统一为 ai-product-deep-research。
 
 [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md

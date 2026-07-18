@@ -1,4 +1,0 @@
-interface:
-  display_name: "产品资料调研"
-  short_description: "深搜外部测评文章与视频，区分官方来源并给出阅读优先级"
-  default_prompt: "使用 $product-review-research 调研这个产品，区分官方来源与外部来源，至少收集 5 篇外部文章和 5 个外部视频，按统一四列表格整理并给出建议优先顺序；确实不足时说明平台内检索范围与缺口。"

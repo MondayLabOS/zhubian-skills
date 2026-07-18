@@ -4,7 +4,7 @@
 
 ## Skills
 
-### product-review-research
+### ai-product-deep-research
 
 调研 AI 产品、软件和数字工具，区分官方来源与外部来源，深入检索外部文章和视频，并按统一资料表格与建议优先顺序交付。
 
@@ -17,12 +17,12 @@
 - 表格后给出建议阅读顺序与理由；
 - 资料确实不足时说明检索范围与缺口，不以低质量内容凑数。
 
-目录：[`skills/product-review-research/`](skills/product-review-research/)
+目录：[`skills/ai-product-deep-research/`](skills/ai-product-deep-research/)
 
 ## 安装
 
 将目标 Skill 目录复制到 Codex 的 Skill 运行目录：
 
 ```bash
-cp -R skills/product-review-research ~/.codex/skills/
+cp -R skills/ai-product-deep-research ~/.codex/skills/
 ```

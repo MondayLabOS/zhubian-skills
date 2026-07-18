@@ -2,7 +2,7 @@
 """
 [INPUT]: 依赖调研输出目录中的 research-report.md 与 research-handoff.json
 [OUTPUT]: 对外提供报告结构、官方/外部来源配额、链接、引用关系与必需字段校验结果
-[POS]: product-review-research 的完成门禁，被 SKILL.md 在扩展调研包交付前调用
+[POS]: ai-product-deep-research 的完成门禁，被 SKILL.md 在扩展调研包交付前调用
 [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """
 
@@ -334,7 +334,7 @@ def run_validation(bundle_dir: Path) -> dict[str, Any]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="校验 product-review-research 调研包")
+    parser = argparse.ArgumentParser(description="校验 ai-product-deep-research 调研包")
     parser.add_argument("bundle_dir", type=Path, help="包含 report 与 handoff 的输出目录")
     parser.add_argument("--json", action="store_true", help="以 JSON 输出结果")
     args = parser.parse_args()
