@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品资料收集"
+  short_description: "收集并核验 AI 产品的官方与外部资料，按四列表格给出阅读优先级"
+  default_prompt: "使用 $ai-product-material-gather 收集这个产品的公开资料，区分官方来源与外部来源，至少收集 5 篇外部文章和 5 个外部视频，按统一四列表格整理并给出建议优先顺序；确实不足时说明平台内检索范围与缺口。"
